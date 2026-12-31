@@ -189,8 +189,8 @@
       </div>
       <div class="ficha" aria-live="polite"></div>
     </div>
-    <h3 class="rotulo">Noticias y comunicados</h3>
-    <div class="noticias"><p class="falta">Aquí saldrán las noticias, convocatorias y comunicados. Falta el primero.</p></div>
+    <h3 class="rotulo" id="t-noticias">Noticias y comunicados</h3>
+    <div class="noticias"></div>
   </section>
 
   <section class="galeria" id="galeria" aria-labelledby="t-galeria" data-tono="oscuro">
@@ -200,16 +200,10 @@
     <dialog class="visor" aria-label="Foto ampliada"><figure></figure><p><button type="button" data-foto="-1">Anterior</button><button type="button" data-foto="1">Siguiente</button><button type="button" class="cierra">Cerrar</button></p></dialog>
   </section>
 
+  <!-- Solo sale cuando hay algún documento subido (pintar.js) -->
   <section class="documentos" id="documentos" aria-labelledby="t-documentos" data-tono="oscuro">
-    <div><h2 id="t-documentos" class="palabras al-ver">Todo <em>a la vista</em></h2>
-    <p class="siglas">La SENAJU es la Secretaría Nacional de la Juventud, y el RENOJ, su Registro Nacional de Organizaciones Juveniles.</p></div>
-    <div>
-      <dl class="biblioteca renglones">
-        <div><dt>Certificación SENAJU y registro RENOJ</dt><dd class="falta">Falta el número o la constancia</dd></div>
-      </dl>
-      <h3>Espacio para integrantes</h3>
-      <p class="falta puerta">Aquí entrarán los integrantes con su clave para ver comunicados e información interna. Se activa cuando la página tenga su servidor.</p>
-    </div>
+    <h2 id="t-documentos" class="palabras al-ver">Nuestros <em>documentos</em></h2>
+    <dl class="biblioteca renglones"></dl>
   </section>
 
   <section class="sumate" id="sumate" aria-labelledby="t-sumate" data-tono="oscuro">
@@ -249,7 +243,6 @@
     </dl>
     <footer>
       <img src="media/real/logo.webp" width="150" height="150" alt="Semillitas de Mostaza. Transformamos vidas, cuidamos nuestro planeta." loading="lazy">
-      <p class="falta">Aviso de privacidad</p>
       <a href="#inicio">Volver al principio</a>
     </footer>
   </section>
@@ -259,8 +252,9 @@
   <a href="#proyectos">Ver proyectos</a>
   <a href="#sumate">Quiero sumarme</a>
 </nav>
-<script src="contenido.js"></script>
-<script src="pintar.js"></script>
-<script src="cine.js"></script>
+<script>
+/* El contenido se pide de nuevo cada minuto: así lo recién publicado se ve sin borrar nada del navegador */
+for (const f of ['contenido.js?' + Math.floor(Date.now() / 60000), 'pintar.js', 'cine.js']) { const s = document.createElement('script'); s.async = false; s.src = f; document.body.append(s); }
+</script>
 </body>
 </html>

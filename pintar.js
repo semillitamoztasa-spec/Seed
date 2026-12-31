@@ -33,7 +33,7 @@
   todos('.pasa-mes').forEach((b) => b.addEventListener('click', () => { mes.setMonth(mes.getMonth() + +b.dataset.pasa); pintaMes(); })); pintaMes();
 
   /* Noticias */
-  const nn = q('.noticias'); if (C.noticias.length) nn.replaceChildren(...C.noticias.map((n) => e('article', '', e('p', 'cuando', larga(n.fecha)), e('h3', '', n.titulo), e('p', '', n.texto))));
+  const nn = q('.noticias'); if (!C.noticias.length) { q('#t-noticias').remove(); nn.remove(); } else nn.replaceChildren(...C.noticias.map((n) => e('article', '', e('p', 'cuando', larga(n.fecha)), e('h3', '', n.titulo), e('p', '', n.texto))));
 
   /* Galería */
   const muro = q('.muro'), visor = q('.visor'), vf = q('.visor figure'); let vistas = [], cual = 0;
@@ -44,7 +44,8 @@
   visor.addEventListener('click', (ev) => { if (ev.target === visor) visor.close(); }); visor.addEventListener('keydown', (ev) => { if (ev.key === 'ArrowRight') abre(cual + 1); if (ev.key === 'ArrowLeft') abre(cual - 1); });
 
   /* Documentos */
-  C.documentos.forEach((d) => { const s = e('dd', d.archivo ? '' : 'falta'); if (d.archivo) { const a = e('a', '', 'Abrir documento'); a.href = d.archivo; s.append(a); } else s.append('Falta el archivo'); q('.biblioteca').append(e('div', '', e('dt', '', d.nombre), s)); });
+  const subidos = C.documentos.filter((d) => d.archivo); if (!subidos.length) q('#documentos').remove(); // sin documentos no hay sección
+  subidos.forEach((d) => { const a = e('a', '', 'Abrir documento'); a.href = d.archivo; q('.biblioteca').append(e('div', '', e('dt', '', d.nombre), e('dd', '', a))); });
 
   /* Perfil: se toca una palabra y se lee qué significa */
   const dice = q('.perfil-dice'), palabras = todos('.perfil button'); const elige = (b) => { palabras.forEach((o) => o.setAttribute('aria-pressed', o === b)); dice.textContent = b.dataset.dice; dice.getAnimations().forEach((a) => a.cancel()); if (!matchMedia('(prefers-reduced-motion: reduce)').matches) dice.animate([{ opacity: 0, transform: 'translateY(26px)' }, { opacity: 1, transform: 'none' }], { duration: 700, easing: 'cubic-bezier(.16,1,.3,1)' }); };
@@ -59,7 +60,7 @@
   if (tactil) q('.escribe').href = `mailto:${C.correo}`; // en el celular, el programa de correo sí está
   if (C.entrar) { // con el servidor encendido el mensaje llega directo al panel del equipo
     q('.como-sale').textContent = 'Tu mensaje llega directo al equipo.'; q('.quien-ve').textContent = 'Tus datos solo los ve el equipo directivo.'; boton.firstElementChild.textContent = 'Enviar'; q('.copia-mensaje').hidden = true;
-    const p = q('.puerta'), a = e('a', 'boton verde', e('span', '', 'Entrar')); a.href = 'entrar'; p.classList.remove('falta'); p.textContent = 'Comunicados, documentos e información interna. Solo para integrantes con su propia clave.'; p.after(a);
+    const a = e('a', '', 'Entrada para integrantes'); a.href = 'entrar'; q('footer').lastElementChild.before(a);
   }
   f.addEventListener('submit', async (ev) => {
     ev.preventDefault(); aviso.hidden = true;
