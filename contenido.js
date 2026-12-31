@@ -315,5 +315,6 @@ window.CONTENIDO = {
    "nombre": "Informes"
   }
  ],
- "correo": "org.semillitasdemostaza@gmail.com"
+ "correo": "org.semillitasdemostaza@gmail.com",
+ "integrantes": true
 };
