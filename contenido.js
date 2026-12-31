@@ -112,12 +112,12 @@ window.CONTENIDO = {
    "Director general"
   ],
   [
-   "Nilda Huayama Chavez",
-   "Secretaria general"
-  ],
-  [
    "Fernanda Diaz Rojas",
    "Subdirectora general"
+  ],
+  [
+   "Nilda Huayama Chavez",
+   "Secretaria general"
   ]
  ],
  "areas": [
