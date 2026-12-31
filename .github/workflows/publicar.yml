@@ -1,0 +1,20 @@
+# Revisa y publica lo que manda el equipo desde la aplicación. No borrar: sin esto solo puede publicar el administrador superior.
+name: Publicar
+on:
+  issues:
+    types: [closed]
+permissions:
+  contents: write
+  issues: write
+  pages: write
+jobs:
+  publicar:
+    if: github.event.issue.title == 'Cambio' && github.event.issue.user.login == github.repository_owner
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: node .github/publicar/publicar.mjs
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          RAMA: Seed
