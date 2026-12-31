@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Semillitas de Mostaza</title>
+<meta name="description" content="Organización juvenil que ayuda a quienes más lo necesitan y cuida el medio ambiente. Transformamos vidas, cuidamos nuestro planeta.">
+<!-- Maqueta: que ningún buscador la muestre. Quitar al publicar. -->
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#d8cbb8">
+<link rel="icon" href="media/icono.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400..700&family=Ibarra+Real+Nova:ital,wght@0,400..700;1,400..700&display=swap">
+<link rel="stylesheet" href="cine.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="saltar" href="#nosotros">Saltar al contenido</a>
+
+<header class="cabecera">
+  <a class="marca" href="#inicio"><img src="media/real/sello.webp" width="52" height="52" alt=""><span>Semillitas de Mostaza</span></a>
+  <button class="abre-menu" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+  <nav id="menu" class="menu" aria-label="Secciones">
+    <a href="#nosotros">Nosotros</a>
+    <a href="#proyectos">Proyectos</a>
+    <a href="#equipo">Equipo</a>
+    <a href="#agenda">Agenda</a>
+    <a href="#galeria">Galería</a>
+    <a href="#sumate">Súmate</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+</header>
+
+<main>
+  <section class="cine" id="inicio" aria-label="La historia de una semilla" data-tono="oscuro">
+    <div class="pantalla">
+      <picture class="toma"><source media="(max-aspect-ratio: 85/100)" srcset="media/v/campo.webp"><img id="primera" src="media/a/campo.webp" alt="Un campo de mostaza en flor al atardecer"></picture>
+      <div id="tomas" aria-hidden="true"></div>
+      <div class="titulo">
+        <p>Transformamos vidas. Cuidamos nuestro planeta.</p>
+        <h1 class="letras">Semillitas <br>de Mostaza</h1>
+      </div>
+      <canvas id="frente" aria-hidden="true"></canvas>
+      <canvas id="polen" aria-hidden="true"></canvas>
+      <p class="puertas">
+        <a class="boton claro" href="#proyectos"><span>Ver proyectos</span></a>
+        <a class="boton verde" href="#sumate"><span>Quiero sumarme</span></a>
+      </p>
+      <div class="frases">
+        <p class="frase abajo" data-n="1">Todo ese campo <em>cupo aquí.</em> <small>Una semilla de dos milímetros.</small></p>
+        <p class="frase abajo" data-n="2">Alguien le dio agua, <em>y esperó.</em></p>
+        <p class="frase arriba" data-n="3">Una mañana <em>se asomó.</em></p>
+        <p class="frase arriba" data-n="4">Creció. <em>Y no creció sola.</em></p>
+        <p class="frase final" data-n="5">Con la gente <em>pasa igual.</em> <small>A veces basta con que alguien se acerque a ayudar.</small></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="nosotros" id="nosotros" aria-label="Quiénes somos, misión y visión" data-tono="claro">
+    <div class="escenario">
+      <div class="fondo" style="--x:72%;--y:78%"><video class="lazo" muted loop playsinline preload="none" poster="media/fotos/brote.webp" data-src="media/lazos/brote.mp4" aria-hidden="true"></video></div>
+      <div class="fondo" style="--x:72%;--y:50%"><video class="lazo" muted loop playsinline preload="none" poster="media/fotos/flor.webp" data-src="media/lazos/flor.mp4" aria-hidden="true"></video></div>
+      <div class="fondo" style="--x:55%;--y:56%"><video class="lazo" muted loop playsinline preload="none" poster="media/fotos/sol.webp" data-src="media/lazos/sol.mp4" aria-hidden="true"></video></div>
+      <article class="capitulo">
+        <h2 class="palabras">Quiénes <em>somos</em></h2>
+        <p>Una organización juvenil certificada por la SENAJU e inscrita en el RENOJ. Jóvenes convencidos de que podemos contrarrestar los efectos ambientales negativos y llevar alegría y esperanza a quienes más lo necesitan.</p>
+      </article>
+      <article class="capitulo">
+        <h2 class="palabras">Nuestra <em>misión</em></h2>
+        <p>Fomentar y promover la conciencia social y el cuidado del medio ambiente mediante actividades solidarias, educativas y sostenibles dirigidas a grupos vulnerables, contribuyendo al desarrollo de comunidades más inclusivas y comprometidas con su entorno.</p>
+      </article>
+      <article class="capitulo">
+        <h2 class="palabras">Nuestra <em>visión</em></h2>
+        <p>Ser una red regional y nacional de líderes juveniles que, desde la empatía, la solidaridad y el compromiso social y ambiental, promueven la justicia, la igualdad de oportunidades y la conciencia ambiental para construir un futuro sostenible.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="pedir" id="historia" aria-labelledby="t-historia" data-tono="oscuro">
+    <video class="lazo" muted loop playsinline preload="none" poster="media/fotos/sendero.webp" data-src="media/lazos/sendero.mp4" aria-hidden="true"></video>
+    <div class="pedir-cabeza">
+      <h2 id="t-historia" class="palabras al-ver">Cómo <em>empezó</em></h2>
+      <p>También nosotros fuimos una semilla.</p>
+    </div>
+    <div class="hoja">
+      <ol class="vias">
+        <li><h3>En el COAR Amazonas</h3><p>Jhampier Goñas Vega, natural del centro poblado Beirut, en Amazonas, decidió fundar su propia organización, movido por un profundo sentimiento de querer ayudar a las familias y personas vulnerables.</p></li>
+        <li><h3>Dos manos amigas</h3><p>Siguiendo esa convicción, se contactó con los directores de Vestir Impacto y EFCIST, organizaciones afines a la iniciativa de construir un mundo mejor.</p></li>
+        <li><h3>El 29 de marzo</h3><p>Convocó a sus amigos a una reunión para explicarles la idea. Todos aceptaron ser parte.</p></li>
+        <li><h3>Los primeros miembros</h3><p>Con ellos, Semillitas de Mostaza fue organizando sus áreas de trabajo y buscando voluntarios que se unieran a la causa.</p>
+          <ul class="miembros"><li>Fernanda Daniela Diaz Rojas</li><li>Harli Llanca Valqui</li><li>Nilda Nadin Huayama Chavez</li><li>Galia Damne Guerrero Tumbajulca</li><li>Karla Taiz Herrera Santillan</li><li>Kathy Jazmin Fernández Díaz</li></ul></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="ayudar" id="valores" aria-labelledby="t-valores" data-tono="claro">
+    <div class="ayudar-cabeza">
+      <img class="lazo" src="media/fotos/verde.webp" alt="" loading="lazy">
+      <h2 id="t-valores" class="palabras al-ver">Para crecer hacen falta <em>cuatro cosas</em></h2>
+      <p>Son nuestros valores.</p>
+    </div>
+    <article class="don agua" data-tono="oscuro"><div class="marco">
+      <video class="lazo" muted loop playsinline preload="none" poster="media/fotos/agua.webp" data-src="media/lazos/agua.mp4" aria-hidden="true"></video>
+      <div class="don-texto">
+        <h3><span class="letras al-ver">Empatía</span> <em>Como el agua</em></h3>
+        <p>Identificarnos profundamente con las realidades, sufrimientos y aspiraciones de las comunidades y del entorno natural, y convertir esa preocupación en compromiso activo.</p>
+      </div>
+    </div></article>
+    <article class="don sol" data-tono="oscuro"><div class="marco">
+      <video class="lazo" muted loop playsinline preload="none" poster="media/fotos/sol.webp" data-src="media/lazos/sol.mp4" aria-hidden="true"></video>
+      <div class="don-texto">
+        <h3><span class="letras al-ver larga">Solidaridad</span> <em>Como el sol</em></h3>
+        <p>Compromiso colectivo con el bienestar de las comunidades vulnerables, de los jóvenes y con la preservación del entorno natural.</p>
+      </div>
+    </div></article>
+    <article class="don tierra" data-tono="claro"><div class="marco">
+      <video class="lazo" muted loop playsinline preload="none" poster="media/fotos/tierra.webp" data-src="media/lazos/tierra.mp4" aria-hidden="true"></video>
+      <div class="don-texto">
+        <h3><span class="letras al-ver larga">Conciencia ambiental</span> <em>Como la tierra</em></h3>
+        <p>La responsabilidad ética de garantizar que las acciones, proyectos y decisiones protejan y regeneren los ecosistemas.</p>
+      </div>
+    </div></article>
+    <article class="don aire" data-tono="oscuro"><div class="marco">
+      <video class="lazo" muted loop playsinline preload="none" poster="media/a/campo.webp" data-src="media/a/campo.mp4" data-v="media/v/campo.mp4" aria-hidden="true"></video>
+      <div class="don-texto">
+        <h3><span class="letras al-ver">Respeto</span> <em>Como el aire</em></h3>
+        <p>Reconocer y valorar la dignidad, la autonomía y las ideas de todos y todas.</p>
+      </div>
+    </div></article>
+  </section>
+
+  <section class="cuentas" id="objetivos" aria-labelledby="t-objetivos" data-tono="claro">
+    <img class="lazo" src="media/fotos/hoja.webp" alt="" loading="lazy">
+    <div>
+      <h2 id="t-objetivos" class="palabras al-ver">Lo que <em>buscamos</em></h2>
+      <p class="general">Promover la participación ciudadana activa en las problemáticas ambientales y sociales de su comunidad, a través de proyectos promovidos por el liderazgo y la empatía.</p>
+    </div>
+    <div class="preguntas renglones">
+      <details open><summary>Proyectos hechos por jóvenes</summary><p>Diseñar e implementar proyectos sociales y ambientales gestionados por jóvenes empáticos y comprometidos con la construcción de una mejor sociedad.</p></details>
+      <details><summary>Jóvenes que lideran</summary><p>Fortalecer las capacidades de liderazgo de los jóvenes a fin de generar un impacto positivo en su desarrollo.</p></details>
+      <details><summary>Áreas con su director</summary><p>Implementar áreas de trabajo, con un director por área, que permita a los integrantes asumir la toma de decisiones estratégicas y mantener el orden interno.</p></details>
+      <details><summary>Alianzas</summary><p>Articular alianzas estratégicas con municipalidades, empresas privadas u organizaciones aliadas para canalizar recursos y ampliar el alcance de nuestras intervenciones.</p></details>
+      <details><summary>Llegar a más gente</summary><p>Establecer estrategias de marketing para potenciar el alcance de la organización, usando de manera activa las herramientas digitales.</p></details>
+    </div>
+  </section>
+
+  <section class="perfil" id="perfil" aria-labelledby="t-perfil" data-tono="oscuro">
+    <div class="perfil-cabeza">
+      <h2 id="t-perfil" class="palabras al-ver">Cómo queremos <em>ser</em></h2>
+      <p>Tomamos como ejemplo el perfil del estudiante IB, para romper las barreras que diferencian a los estudiantes según la institución a la que pertenecen.</p>
+    </div>
+    <div class="perfil-juego"><div class="perfil-lista">
+      <button type="button" aria-pressed="false" data-dice="Cultivan la curiosidad y desarrollan habilidades de investigación autónoma y colaborativa.">Indagadores</button>
+      <button type="button" aria-pressed="false" data-dice="Exploran el conocimiento conceptual a través de una gran variedad de disciplinas.">Informados e instruidos</button>
+      <button type="button" aria-pressed="false" data-dice="Aplican el pensamiento crítico y creativo para analizar y actuar ante problemas complejos.">Pensadores</button>
+      <button type="button" aria-pressed="false" data-dice="Expresan ideas e información con confianza, creatividad y empatía.">Buenos comunicadores</button>
+      <button type="button" aria-pressed="false" data-dice="Actúan con honradez, honestidad y un profundo sentido de la justicia y equidad.">Íntegros</button>
+      <button type="button" aria-pressed="false" data-dice="Valoran su propia cultura y respetan las perspectivas y tradiciones de los demás.">De mentalidad abierta</button>
+      <button type="button" aria-pressed="false" data-dice="Muestran empatía, sensibilidad y un compromiso real de ayudar a los demás.">Solidarios</button>
+      <button type="button" aria-pressed="false" data-dice="Afrontan situaciones inciertas con valentía, sensatez y espíritu de superación.">Audaces</button>
+      <button type="button" aria-pressed="false" data-dice="Comprenden la importancia del bienestar físico, mental y emocional.">Equilibrados</button>
+      <button type="button" aria-pressed="false" data-dice="Evalúan de forma consciente sus propias experiencias, aprendizajes y limitaciones personales.">Reflexivos</button>
+    </div>
+    <p class="perfil-dice" aria-live="polite"></p></div>
+  </section>
+
+  <section class="proyectos" id="proyectos" aria-labelledby="t-proyectos" data-tono="oscuro">
+    <div class="ventana">
+      <div class="riel">
+        <h2 id="t-proyectos" class="palabras al-ver">Lo que ya <em>está creciendo</em></h2>
+      </div>
+    </div>
+  </section>
+
+  <section class="equipo" id="equipo" aria-labelledby="t-equipo" data-tono="oscuro">
+    <h2 id="t-equipo" class="palabras al-ver">Quiénes lo <em>hacen crecer</em></h2>
+    <h3 class="rotulo">Junta directiva</h3>
+    <ul class="junta"></ul>
+    <div class="areas"></div>
+  </section>
+
+  <section class="agenda" id="agenda" aria-labelledby="t-agenda" data-tono="claro">
+    <h2 id="t-agenda" class="palabras al-ver">Nuestra <em>agenda</em></h2>
+    <div class="agenda-partes">
+      <div class="calendario">
+        <div class="cal-cabeza"><button type="button" class="pasa-mes" data-pasa="-1" aria-label="Mes anterior">&larr;</button><h3 class="mes" aria-live="polite"></h3><button type="button" class="pasa-mes" data-pasa="1" aria-label="Mes siguiente">&rarr;</button></div>
+        <div class="semana" aria-hidden="true"><span>lu</span><span>ma</span><span>mi</span><span>ju</span><span>vi</span><span>sá</span><span>do</span></div>
+        <div class="dias"></div>
+      </div>
+      <div class="ficha" aria-live="polite"></div>
+    </div>
+    <h3 class="rotulo">Noticias y comunicados</h3>
+    <div class="noticias"><p class="falta">Aquí saldrán las noticias, convocatorias y comunicados. Falta el primero.</p></div>
+  </section>
+
+  <section class="galeria" id="galeria" aria-labelledby="t-galeria" data-tono="oscuro">
+    <h2 id="t-galeria" class="palabras al-ver">Pequeños gestos, <em>grandes cambios</em></h2>
+    <div class="filtros" role="group" aria-label="Elegir proyecto"></div>
+    <div class="muro"></div>
+    <dialog class="visor" aria-label="Foto ampliada"><figure></figure><p><button type="button" data-foto="-1">Anterior</button><button type="button" data-foto="1">Siguiente</button><button type="button" class="cierra">Cerrar</button></p></dialog>
+  </section>
+
+  <section class="documentos" id="documentos" aria-labelledby="t-documentos" data-tono="oscuro">
+    <div><h2 id="t-documentos" class="palabras al-ver">Todo <em>a la vista</em></h2>
+    <p class="siglas">La SENAJU es la Secretaría Nacional de la Juventud, y el RENOJ, su Registro Nacional de Organizaciones Juveniles.</p></div>
+    <div>
+      <dl class="biblioteca renglones">
+        <div><dt>Certificación SENAJU y registro RENOJ</dt><dd class="falta">Falta el número o la constancia</dd></div>
+      </dl>
+      <h3>Espacio para integrantes</h3>
+      <p class="falta puerta">Aquí entrarán los integrantes con su clave para ver comunicados e información interna. Se activa cuando la página tenga su servidor.</p>
+    </div>
+  </section>
+
+  <section class="sumate" id="sumate" aria-labelledby="t-sumate" data-tono="oscuro">
+    <div>
+      <h2 id="t-sumate" class="palabras al-ver">Súmate a <em>Semillitas</em></h2>
+      <p>Inscríbete como integrante o escríbenos por cualquier otra cosa. <span class="como-sale">Al enviar se abre tu correo con el mensaje ya escrito, dirigido a la organización.</span></p>
+    </div>
+    <form class="formulario">
+      <fieldset class="elige" aria-label="Qué formulario necesitas"><input type="radio" id="f-ins" name="tipo" value="Inscripción" checked><label for="f-ins">Inscribirme</label><input type="radio" id="f-con" name="tipo" value="Contacto"><label for="f-con">Escribirles</label></fieldset>
+      <label for="nombre">Nombre y apellidos</label><input id="nombre" name="nombre" maxlength="100" autocomplete="name" required>
+      <fieldset class="solo-inscripcion">
+        <label for="edad">Edad</label><input id="edad" name="edad" type="number" inputmode="numeric" min="5" max="110" required>
+        <label for="lugar">Dónde vives</label><input id="lugar" name="lugar" maxlength="100" autocomplete="address-level2" required>
+        <label for="celular">Celular</label><input id="celular" name="celular" maxlength="40" type="tel" autocomplete="tel" required>
+        <label for="area">Área que te interesa</label><select id="area" name="area"><option value="">Todavía no lo sé</option></select>
+      </fieldset>
+      <fieldset class="solo-inscripcion" data-contacto hidden disabled>
+        <label for="motivo">Motivo</label><select id="motivo" name="motivo"><option>Quiero donar</option><option>Propongo una alianza</option><option>Tengo una consulta</option></select>
+        <label for="responder">Tu correo o celular, para responderte</label><input id="responder" name="responder" maxlength="120" required>
+      </fieldset>
+      <input class="trampa" name="web" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <label for="mensaje" class="pregunta">Por qué quieres unirte</label><textarea id="mensaje" maxlength="3000" name="mensaje" rows="4" required></textarea>
+      <button class="boton verde"><span>Abrir mi correo</span></button>
+      <p class="enviado" role="status" hidden><span>Se abrió tu correo con el mensaje escrito: solo falta que toques «Enviar». ¿No se abrió?</span> <button type="button" class="copia-mensaje">Copiar el mensaje</button></p>
+      <p class="chico"><span class="quien-ve">Esta página no guarda tus datos.</span> Si eres menor de edad, escríbenos junto con tu mamá, tu papá o quien te cuida.</p>
+    </form>
+  </section>
+
+  <section class="contacto" id="contacto" aria-labelledby="t-contacto" data-tono="oscuro">
+    <video class="lazo" muted loop playsinline preload="none" poster="media/fotos/ocaso.webp" data-src="media/lazos/ocaso.mp4" aria-hidden="true"></video>
+    <h2 id="t-contacto" class="letras al-ver">Hablemos</h2>
+    <dl>
+      <div class="ancho"><dt>Correo</dt><dd><a class="escribe" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=org.semillitasdemostaza@gmail.com" target="_blank" rel="noopener">org.semillitasdemostaza<wbr>@gmail.com</a> <button type="button" class="copia-correo">Copiar</button></dd></div>
+      <div><dt>Instagram</dt><dd><a href="https://www.instagram.com/semillitasdemostaza_org" target="_blank" rel="noopener">semillitasdemostaza_org</a></dd></div>
+      <div><dt>TikTok</dt><dd><a href="https://www.tiktok.com/@semillitasdemostaza2" target="_blank" rel="noopener">semillitasdemostaza2</a></dd></div>
+      <div><dt>Facebook</dt><dd>Semillitas De Mostaza</dd></div>
+    </dl>
+    <footer>
+      <img src="media/real/logo.webp" width="150" height="150" alt="Semillitas de Mostaza. Transformamos vidas, cuidamos nuestro planeta." loading="lazy">
+      <p class="falta">Aviso de privacidad</p>
+      <a href="#inicio">Volver al principio</a>
+    </footer>
+  </section>
+</main>
+
+<nav class="barra" aria-label="Accesos rápidos">
+  <a href="#proyectos">Ver proyectos</a>
+  <a href="#sumate">Quiero sumarme</a>
+</nav>
+<script src="contenido.js"></script>
+<script src="pintar.js"></script>
+<script src="cine.js"></script>
+</body>
+</html>
