@@ -195,8 +195,8 @@ window.CONTENIDO = {
    "canastas-listas",
    823,
    441,
-   "Las canastas, listas",
-   "Navidad"
+   "Las canastas,",
+   "Una navidad para regalar alegria"
   ],
   [
    "con-lo-reunido",
