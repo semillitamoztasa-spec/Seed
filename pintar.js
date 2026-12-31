@@ -58,9 +58,9 @@
   const texto = () => { const d = new FormData(f); return `${d.get('mensaje').trim()}\n\n${Object.entries(NOMBRES).filter(([k]) => d.get(k)).map(([k, t]) => `${t}: ${d.get(k).trim()}`).join('\n')}`; };
   const asunto = () => { const d = new FormData(f); return `${d.get('motivo') || 'Inscripción'} - ${d.get('nombre').trim()}`; }, dicho = q('.enviado span'), boton = q('button.boton', f), tactil = matchMedia('(pointer: coarse)').matches;
   if (tactil) q('.escribe').href = `mailto:${C.correo}`; // en el celular, el programa de correo sí está
+  if (C.entrar || C.integrantes) { const a = e('a', '', 'Entrada para integrantes'); a.href = C.entrar ? 'entrar' : 'integrantes.html'; q('footer').lastElementChild.before(a); }
   if (C.entrar) { // con el servidor encendido el mensaje llega directo al panel del equipo
     q('.como-sale').textContent = 'Tu mensaje llega directo al equipo.'; q('.quien-ve').textContent = 'Tus datos solo los ve el equipo directivo.'; boton.firstElementChild.textContent = 'Enviar'; q('.copia-mensaje').hidden = true;
-    const a = e('a', '', 'Entrada para integrantes'); a.href = 'entrar'; q('footer').lastElementChild.before(a);
   }
   f.addEventListener('submit', async (ev) => {
     ev.preventDefault(); aviso.hidden = true;

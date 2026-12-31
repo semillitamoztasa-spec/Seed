@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer"><meta name="robots" content="noindex, nofollow">
+<title>Integrantes · Semillitas de Mostaza</title>
+<meta name="theme-color" content="#d8cbb8">
+<link rel="icon" href="media/icono.png" type="image/png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400..700&family=Ibarra+Real+Nova:ital,wght@0,400..700;1,400..700&display=swap">
+<link rel="stylesheet" href="integrantes.css">
+</head>
+<body>
+<header>
+  <a href="./"><img src="media/real/sello.webp" width="52" height="52" alt=""><span>Semillitas de Mostaza</span></a>
+  <button class="salir" type="button" hidden>Salir</button>
+</header>
+<main class="puerta">
+  <picture><source media="(max-aspect-ratio: 85/100)" srcset="media/v/campo.webp"><img class="campo" src="media/a/campo.webp" alt=""></picture>
+  <div class="entrada">
+    <h1>Hola, <em>integrante</em></h1>
+    <form novalidate>
+      <label for="codigo">Escribe tu código</label>
+      <div class="linea"><input id="codigo" name="codigo" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="60"><button>Entrar</button></div>
+      <label class="recuerda"><input type="checkbox" name="recuerda"> Recordarme en este aparato</label>
+      <p class="mal" role="alert"></p>
+    </form>
+  </div>
+</main>
+<noscript><p>Esta parte necesita JavaScript para abrir lo que está cifrado.</p></noscript>
+<script type="module" src="integrantes.js"></script>
+</body>
+</html>
