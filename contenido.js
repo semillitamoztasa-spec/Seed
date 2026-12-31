@@ -202,7 +202,7 @@ window.CONTENIDO = {
    "con-lo-reunido",
    1080,
    602,
-   "Con lo reunido",
+   "Entrega oficial a la Casa Hogar de Lamud",
    "Tu pequeño regalo"
   ],
   [
