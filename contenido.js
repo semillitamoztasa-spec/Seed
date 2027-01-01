@@ -10,6 +10,11 @@ window.CONTENIDO = {
  "noticias": [],
  "agenda": [
   {
+   "fecha": "2026-12-13",
+   "titulo": "Entrega de canastas navideñas a adultos mayores",
+   "texto": "Una fecha para llevar alegria a los adultos mayores de Lamud. Luego la exhaustiva recolección el día anterior se pudo elaborar 8 canastas navideñas y con ellos regalar alegria en esta navidad 🎄"
+  },
+  {
    "fecha": "2026-07-18",
    "titulo": "Tu pequeño regalo, su gran sonrisa",
    "texto": "Campaña de donación para la Casa Hogar y Centro de Día para el Adulto Mayor Chiara Lubich."
