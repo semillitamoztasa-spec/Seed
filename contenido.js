@@ -163,7 +163,7 @@ window.CONTENIDO = {
    "secretaria": "Nicoll Castro Salazar"
   },
   {
-   "area": "Recuerdos Humanos",
+   "area": "Recursos Humanos",
    "direccion": "Danna Medina López",
    "sub": [
     "Franck Allison Linarez Chingo",
